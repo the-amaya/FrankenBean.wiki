@@ -1,0 +1,1 @@
+optimize the heading/filling cycle. The heater should start while we are filling. maybe move some logic out of the main program
